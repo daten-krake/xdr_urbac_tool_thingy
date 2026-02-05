@@ -1,0 +1,14 @@
+{
+  "displayName": "Defender - Reader",
+  "description": "Read-only access across all Defender XDR security data, posture, and configuration. Suitable for auditors, compliance staff, or stakeholders who need visibility without the ability to take action.",
+  "rolePermissions": [
+    {
+      "allowedResourceActions": [
+        "microsoft.xdr/secops/securitydata/securitydatabasics/read",
+        "microsoft.xdr/secops/rawdata/huntingschema/read",
+        "microsoft.xdr/securityposture/read",
+        "microsoft.xdr/configuration/security/read"
+      ]
+    }
+  ]
+}

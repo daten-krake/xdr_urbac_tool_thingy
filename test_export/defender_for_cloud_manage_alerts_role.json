@@ -1,0 +1,10 @@
+{
+  "displayName": "Defender for Cloud, manage alerts role",
+  "rolePermissions": [
+    {
+      "allowedResourceActions": [
+        "microsoft.xdr/secops/securitydata/alerts/manage"
+      ]
+    }
+  ]
+}

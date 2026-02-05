@@ -1,0 +1,15 @@
+{
+  "displayName": "Defender - Security Analyst",
+  "description": "Read access to all security data plus the ability to manage alerts, take response actions, and use basic live response. Designed for SOC analysts performing day-to-day triage, investigation, and incident response.",
+  "rolePermissions": [
+    {
+      "allowedResourceActions": [
+        "microsoft.xdr/secops/securitydata/alerts/manage",
+        "microsoft.xdr/secops/securitydata/response/manage",
+        "microsoft.xdr/secops/securitydata/liveresponse-basic/manage",
+        "microsoft.xdr/secops/rawdata/huntingschema/read",
+        "microsoft.xdr/configuration/security/core/read"
+      ]
+    }
+  ]
+}

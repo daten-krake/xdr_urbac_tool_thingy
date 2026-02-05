@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "roles": {
+    "Defender - Reader": {
+      "id": "658ecddf-5fb2-42f4-9600-6030b9170425",
+      "hash": "962cf9fb17e1254621be344db97380d3e1bac2ca32db45a15915bb0a831dc8fe",
+      "source_file": "reader.json",
+      "deployed_at": "2026-02-05T14:38:31Z"
+    },
+    "Defender - Security Analyst": {
+      "id": "070c92c2-03fa-45f1-a1cf-840abb772c92",
+      "hash": "0c3d5f1fc342e6b2b8dbd0bb690c14916e48df7c2c6b551592f8ac156066b496",
+      "source_file": "security_analyst.json",
+      "deployed_at": "2026-02-05T14:38:31Z"
+    },
+    "Defender - Security Engineer": {
+      "id": "3a8eddbb-ec00-423b-87b2-1a691c682ad2",
+      "hash": "0bd92a4ed2e97902385647dc9dc68749a3f147ff658742547c1c4737c3de2f36",
+      "source_file": "security_engineer.json",
+      "deployed_at": "2026-02-05T14:38:32Z"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "displayName": "reader",
+  "rolePermissions": [
+    {
+      "allowedResourceActions": [
+        "microsoft.xdr/secops/securitydata/alerts/manage"
+      ]
+    }
+  ]
+}
